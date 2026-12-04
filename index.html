@@ -234,6 +234,23 @@
 .home-page #news>p{margin:4px 0 0}
 @media(max-width:760px){.home-page #news .section-header h2{font-size:17px}.home-page #news .news li{grid-template-columns:76px minmax(0,1fr);gap:8px;padding:5px 0}.home-page #news .news li p,.home-page #news .news li p a,.home-page #news .news li p strong,.home-page #news .news li p em{font-size:12px;line-height:1.55}.home-page #news .news time{font-size:10px}}
 </style>
+<style id="consistent-type-scale">
+.home-page{--type-body:15px;--type-small:13px;--type-meta:12px;--type-project:17px;--type-section:22px}
+.home-page .main,.home-page .main p,.home-page .main li{font-size:var(--type-body);line-height:1.65}
+.home-page .main .section-header h2,.home-page .main > section.section > .section-header h2,.home-page .academic-activities .section-header h2{font-size:var(--type-section);line-height:1.3}
+.home-page .main > #research > .section-header h2{font-size:28px}
+.home-page #research .work h3,.home-page #research .work h3 a,.home-page .teaching-workshop h3,.home-page .teaching-grid h3{font-size:var(--type-project);line-height:1.4}
+.home-page #research .work .desc,.home-page .teaching-grid li,.home-page .teaching-workshop p,.home-page #service>p{font-size:var(--type-body);line-height:1.65}
+.home-page #research .work .authors,.home-page #research .work .meta,.home-page #research .work .project-links,.home-page #research .work .project-links a,.home-page #research .work .contribution,.home-page .main .section-header p,.home-page .architecture-card p,.home-page .architecture-card .architecture-credit,.home-page .workshop-student-work figcaption,.home-page .teaching-workshop .workshop-credits,.home-page .research-background>summary,.home-page .architecture-description summary{font-size:var(--type-small);line-height:1.5}
+.home-page #research .work .keyword,.home-page #research .filter-count{font-size:var(--type-meta)}
+.home-page .architecture-card h3,.home-page .architecture-card h3 a{font-size:var(--type-body);line-height:1.4}
+.home-page .profile .profile-degrees p{font-size:var(--type-small);line-height:1.5;margin:4px 0}
+.home-page .profile .degree-advisors{font-size:var(--type-meta);color:var(--muted)}
+.home-page #news .section-header h2{font-size:18px}
+.home-page #news .news li p,.home-page #news .news li p a,.home-page #news .news li p strong,.home-page #news .news li p em{font-size:13px}
+.home-page #news .news time{font-size:11px}
+@media(max-width:760px){.home-page{--type-project:16px;--type-section:20px}.home-page .main > #research > .section-header h2{font-size:25px}.home-page #news .section-header h2{font-size:17px}.home-page #news .news li p,.home-page #news .news li p a,.home-page #news .news li p strong,.home-page #news .news li p em{font-size:12px}.home-page #news .news time{font-size:11px}}
+</style>
 </head>
 <body class="home-page">
 <a class="skip" href="#main">Skip to content</a>
@@ -245,7 +262,7 @@
 <h2>Shuo Feng <span class="name-zh" lang="zh-Hans">丰硕</span></h2>
 <p class="role">Ph.D. Candidate · Information Science</p>
 <p class="affiliation">Cornell Tech, New York<br>Advisor: <a href="https://thijsroumen.eu/">Thijs Roumen</a></p>
-<div class="profile-degrees" aria-label="Previous degrees"><p><strong>Cornell University</strong> · M.S. in Matter Design Computation; M.S. in Information Science</p><p><strong>SCI-Arc</strong> · M.Arch II</p></div>
+<div class="profile-degrees" aria-label="Previous degrees"><p><strong>Cornell University</strong></p><p>M.S. in Matter Design Computation<br><span class="degree-advisors">Advisors: Jenny Sabin, Saleh Kalantari</span></p><p>M.S. in Information Science</p><p><strong>SCI-Arc</strong> · M.Arch II<br><span class="degree-advisors">Advisor: Casey Rehm</span></p></div>
 </div>
 <p class="interests">HCI · Interactive design tools · CAD · Digital fabrication · Human–AI interaction</p>
 <div class="profile-links">
