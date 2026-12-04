@@ -223,6 +223,17 @@
 .home-page #news a,.home-page #news summary{font-size:13px;line-height:1.5}
 }
 </style>
+<style id="compact-news-feed">
+.home-page #news .section-header h2{font-size:1.15rem}
+.home-page #news .section-header{margin-bottom:8px;padding-bottom:0}
+.home-page #news .news{margin:0;padding:0;list-style:none}
+.home-page #news .news li{display:grid;grid-template-columns:105px minmax(0,1fr);gap:10px;padding:5px 0;align-items:baseline}
+.home-page #news .news li p,.home-page #news .news li p a,.home-page #news .news li p strong,.home-page #news .news li p em{font-size:13px;line-height:1.5;margin:0}
+.home-page #news .news time{font-size:11px;line-height:1.5;color:var(--muted)}
+.home-page #news .older-news summary,.home-page #news>p a{font-size:12px;line-height:1.5}
+.home-page #news>p{margin:4px 0 0}
+@media(max-width:760px){.home-page #news .section-header h2{font-size:17px}.home-page #news .news li{grid-template-columns:76px minmax(0,1fr);gap:8px;padding:5px 0}.home-page #news .news li p,.home-page #news .news li p a,.home-page #news .news li p strong,.home-page #news .news li p em{font-size:12px;line-height:1.55}.home-page #news .news time{font-size:10px}}
+</style>
 </head>
 <body class="home-page">
 <a class="skip" href="#main">Skip to content</a>
