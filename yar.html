@@ -18,38 +18,15 @@
 
 .hero h1{letter-spacing:-.07em}.affiliation{max-width:850px}.video-frame{margin:28px 0 0;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#202124;border:1px solid var(--line)}.video-frame iframe{width:100%;height:100%;display:block;border:0}.wide-figure img{max-height:650px;object-fit:contain}.hero-figure img{max-height:640px;object-fit:contain}.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}.detail-grid .wide-figure{margin:0}.detail-grid .wide-figure img{aspect-ratio:3/2;object-fit:contain}.feature p{line-height:1.6}.section-intro a{font-weight:600}@media(max-width:740px){.detail-grid{grid-template-columns:1fr}.topinner .nav{gap:14px}}
 </style>
-
-<style id="interactive-project-demo">
-.project-demo{margin:34px 0 8px;border:1px solid #e8cdd0;border-radius:12px;padding:24px;background:#fff}
-.project-demo .demo-kicker{font-size:.73rem;letter-spacing:.12em;text-transform:uppercase;color:#b31b1b;font-weight:750;margin-bottom:8px}
-.project-demo h3{font-size:1.45rem;line-height:1.25;margin:0 0 10px}
-.project-demo p{font-size:.94rem;margin:0 0 12px;color:#515b65}
-.project-demo .demo-controls{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
-.project-demo button,.project-demo select{appearance:auto;font:inherit;font-weight:650;font-size:.88rem;border:1px solid #d9dcde;border-radius:6px;padding:9px 13px;background:#fff;color:#262b30;min-height:42px}
-.project-demo button[aria-pressed="true"]{background:#b31b1b;color:#fff;border-color:#b31b1b}
-.project-demo button:hover,.project-demo select:hover{border-color:#b31b1b}
-.project-demo button:focus-visible,.project-demo select:focus-visible{outline:3px solid #b31b1b;outline-offset:3px}
-.project-demo .demo-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:18px;align-items:center}
-.project-demo .demo-picture{background:#f8f8f8;border:1px solid #e7e8e9;border-radius:9px;padding:10px;min-width:0}
-.project-demo svg{display:block;width:100%;height:auto}
-.project-demo .demo-copy{min-width:0}.project-demo .demo-copy h4{font-size:1.12rem;margin:0 0 8px;color:#262b30}
-.project-demo .demo-copy p:last-child{margin:0}
-.project-demo .demo-note{margin:15px 0 0;font-size:.76rem;color:#647078}
-.project-demo .demo-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
-.project-demo .demo-card{border:1px solid #e7e8e9;border-radius:9px;padding:12px;min-width:0}
-.project-demo .demo-card label{font-size:.77rem;font-weight:650;color:#647078;display:block;margin-bottom:6px}
-.project-demo .demo-card select{width:100%;margin-bottom:10px;text-overflow:ellipsis}
-.project-demo .demo-card h4{margin:10px 0 6px;font-size:1.05rem}
-.project-demo .demo-card p{margin:0;font-size:.83rem}
-.project-demo .shape-layer{display:none}.project-demo .shape-layer.active{display:block}
-.project-demo .room-stage{--room-color:#5a98ce;--room-bg:#1b3044;--room-rhythm:5.8s;--room-stroke:#9bcdff;background:var(--room-bg);transition:background .4s ease}
-.project-demo .room-stage[data-mode="calm"]{--room-color:#da8852;--room-bg:#482b20;--room-rhythm:2.5s;--room-stroke:#ffd4a9}
-.project-demo .room-panel{fill:var(--room-color);stroke:var(--room-stroke);stroke-width:2;transform-box:fill-box;transform-origin:center;animation:room-shape var(--room-rhythm) ease-in-out infinite alternate;transition:fill .4s ease,stroke .4s ease}
-.project-demo .room-panel:nth-child(2n){animation-delay:-1s}
-.project-demo .room-stage[data-paused="true"] .room-panel{animation-play-state:paused}
-@keyframes room-shape{from{transform:scale(.89,.78)}to{transform:scale(1.02,1.08)}}
-@media(max-width:680px){.project-demo{padding:17px}.project-demo .demo-grid{grid-template-columns:1fr}.project-demo .demo-pair{gap:8px}.project-demo .demo-card{padding:9px}.project-demo .demo-card p{font-size:.8rem}.project-demo .demo-card select{font-size:.78rem;padding:8px 5px}}
-@media(prefers-reduced-motion:reduce){.project-demo .room-panel{animation:none}.project-demo .room-stage{transition:none}}
+<style id="subtle-project-motion">
+@media(prefers-reduced-motion:no-preference){
+.hero h1,.hero .subtitle,.hero .actions{animation:project-enter .45s ease-out both}
+@keyframes project-enter{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+.fill.motion-ready{transform:scaleX(0);transform-origin:left;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.fill.motion-ready.motion-in{transform:scaleX(1)}
+.stat strong{font-variant-numeric:tabular-nums}
+@media(hover:hover){.pill,.hero-figure a img,.wide-figure a img,.gallery a img{transition:transform .18s ease-out,box-shadow .18s ease-out}.hero-figure a img:hover,.wide-figure a img:hover,.gallery a img:hover{transform:scale(1.005)}}
+}
 </style>
 </head>
 <body>
@@ -61,7 +38,7 @@
 <p class="subtitle">A Mixed Reality CAD Tool for 3D Wire Bending</p>
 <div class="authors"><strong>Shuo Feng<sup>1</sup></strong>, Bo Liu<sup>1</sup>, Yifan (Lavenda) Shan<sup>1</sup>, Roy Zunder<sup>1</sup>, Wei-Che Lin<sup>2</sup><br>Tri Dinh<sup>3</sup>, Harald Haraldsson<sup>1</sup>, Ofer Berman<sup>1,4</sup>, <a href="https://thijsroumen.eu/">Thijs Roumen<sup>1</sup></a></div>
 <p class="affiliation"><sup>1</sup> Cornell Tech &nbsp; <sup>2</sup> Cornell University &nbsp; <sup>3</sup> Macaulay Honors College &nbsp; <sup>4</sup> Technion</p>
-<div class="actions"><a class="pill primary" href="https://doi.org/10.1145/3745778.3766654">Published Paper ↗</a><a class="pill" href="https://arxiv.org/abs/2410.23540">arXiv ↗</a><a class="pill" href="https://www.youtube.com/watch?v=N6NLhezjP6w">Video ↗</a><a class="pill" href="https://matteroftechlab.org/projects/2024-shuo-y-ar/yar.html">Lab Project ↗</a><a class="pill" href="#cite">BibTeX ↓</a><a class="pill" href="#interactive-demo">Try it ↓</a></div>
+<div class="actions"><a class="pill primary" href="https://doi.org/10.1145/3745778.3766654">Published Paper ↗</a><a class="pill" href="https://arxiv.org/abs/2410.23540">arXiv ↗</a><a class="pill" href="https://www.youtube.com/watch?v=N6NLhezjP6w">Video ↗</a><a class="pill" href="https://matteroftechlab.org/projects/2024-shuo-y-ar/yar.html">Lab Project ↗</a><a class="pill" href="#cite">BibTeX ↓</a></div>
 <figure class="hero-figure"><a href="https://arxiv.org/html/2410.23540v2/figures/figureone.png"><img fetchpriority="high" decoding="async" src="https://arxiv.org/html/2410.23540v2/figures/figureone.png" alt="Mixed reality design of wire structures, hand gestures for connectors, a fabricated table-edge cup holder, a CNC wire bender, and a freeform marble track."></a><figcaption>Figure 1 · From a gesture in the physical environment to a functional wire structure. Click any figure to see its full resolution.</figcaption></figure>
 <p class="thesis">What if <strong>the material itself</strong> could compensate for the imprecision of designing in mixed reality?</p>
 </section>
@@ -71,7 +48,6 @@
 <figure class="wide-figure"><a href="https://arxiv.org/html/2410.23540v2/figures/fiigure2.png"><img loading="lazy" decoding="async" src="https://arxiv.org/html/2410.23540v2/figures/fiigure2.png" alt="Examples of fabricated bent-wire attachments for existing objects."></a><figcaption>Figure 2 · A collection of functional wire structures designed for everyday objects.</figcaption></figure>
 </section>
 <section id="design"><p class="eyebrow">02 / Design space</p><h2>From gestures to physical connections.</h2><p class="section-intro">We organize connectors around the geometry they engage with and the way they hold or carry an object.</p>
-<div class="project-demo" id="interactive-demo"><p class="demo-kicker">Interactive example · connector design space</p><h3>What do you want to attach to?</h3><p>Choose the geometry of an existing object to explore a possible wire connector.</p><div class="demo-controls" aria-label="Choose object geometry"><button type="button" data-connector="hole" aria-pressed="true">Hole</button><button type="button" data-connector="edge" aria-pressed="false">Edge</button><button type="button" data-connector="volume" aria-pressed="false">Volume</button></div><div class="demo-grid"><div class="demo-picture"><svg viewBox="0 0 360 192" role="img" aria-label="Illustrative connector engaging a hole, edge, or volume"><g data-shape="hole" class="shape-layer active"><rect x="94" y="16" width="170" height="125" rx="9" fill="#e7e9eb" stroke="#a8aeb3" stroke-width="2"/><circle cx="180" cy="87" r="23" fill="#fff" stroke="#b5bcc0" stroke-width="2"/><path d="M180 105c-36-8-37-40-7-52 23-10 43 14 28 33l-20 20v56h58" fill="none" stroke="#b31b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g><g data-shape="edge" class="shape-layer"><path d="M35 42H285L323 77H73Z" fill="#e7e9eb" stroke="#a8aeb3" stroke-width="2"/><path d="M73 77H323V112H73Z" fill="#cdd1d5" stroke="#a8aeb3" stroke-width="2"/><path d="M195 46h62q15 0 15 14v52q0 14-15 14h-50v38h-50" fill="none" stroke="#b31b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g><g data-shape="volume" class="shape-layer"><rect x="132" y="41" width="96" height="132" rx="13" fill="#d4d9dd" stroke="#a8aeb3" stroke-width="2"/><ellipse cx="180" cy="41" rx="48" ry="13" fill="#eff0f1" stroke="#a8aeb3" stroke-width="2"/><path d="M132 83q-37 1-37 18t85 20q85-2 85-20t-37-18m37 18v49h40M95 101v49H55" fill="none" stroke="#b31b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></svg></div><div class="demo-copy" aria-live="polite"><h4 data-connector-title>Engage an opening</h4><p data-connector-copy>A hook-like shape can pass into a hole and engage its boundary. The opening determines where the attachment is placed.</p></div></div><p class="demo-note">Conceptual schematics inspired by Figure 4; not dimensioned wire shapes or fabrication-ready designs.</p><script>(()=>{const b=document.currentScript.parentElement;const data={hole:["Engage an opening","A hook-like shape can pass into a hole and engage its boundary. The opening determines where the attachment is placed."],edge:["Attach to a boundary","A clip-like connector can grip an accessible edge. Its geometry follows the thickness and position of that surface."],volume:["Wrap around an object","A connector can be shaped around a volume. Wire flexibility can make the connection more forgiving of small measurement differences."]};b.querySelectorAll("button[data-connector]").forEach(btn=>btn.addEventListener("click",()=>{const k=btn.dataset.connector;b.querySelectorAll("button[data-connector]").forEach(x=>x.setAttribute("aria-pressed",String(x===btn)));b.querySelectorAll("[data-shape]").forEach(x=>x.classList.toggle("active",x.dataset.shape===k));b.querySelector("[data-connector-title]").textContent=data[k][0];b.querySelector("[data-connector-copy]").textContent=data[k][1]}))})();</script></div>
 <figure class="wide-figure"><a href="https://arxiv.org/html/2410.23540v2/figures/designspace_real.png"><img loading="lazy" decoding="async" src="https://arxiv.org/html/2410.23540v2/figures/designspace_real.png" alt="A matrix of wire structures organized by target geometry and the interaction between the object and its connector."></a><figcaption>Figure 4 · Design space for wire connectors, mapped by physical engagement and target geometry.</figcaption></figure>
 <div class="feature-strip"><div class="feature"><b>01 / Holes</b><p>Engage a point or opening with a hook or similar connector.</p></div><div class="feature"><b>02 / Edges</b><p>Attach to a surface boundary, such as the rim of a table.</p></div><div class="feature"><b>03 / Volumes</b><p>Wrap around the object with a wire structure shaped to fit.</p></div></div>
 </section>
@@ -101,5 +77,11 @@
 </main>
 <script>
 const copy=document.getElementById('copy-citation');const bib=document.getElementById('bib');copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(bib.innerText);copy.textContent='Copied!';setTimeout(()=>copy.textContent='Copy BibTeX',1700)}catch(e){const sel=window.getSelection();const r=document.createRange();r.selectNodeContents(bib);sel.removeAllRanges();sel.addRange(r);copy.textContent='Selected — copy manually'}})
+</script>
+<script id="subtle-project-motion-script">
+(()=>{if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+const items=[...document.querySelectorAll('.stat strong,.compare .fill')];if(!items.length)return;
+const observer=new IntersectionObserver(entries=>{entries.forEach(({target,isIntersecting})=>{if(!isIntersecting)return;observer.unobserve(target);if(target.classList.contains('fill')){target.classList.add('motion-in');return}const original=target.textContent.trim(),match=original.match(/^(\d+(?:\.\d+)?)(.*)$/);if(!match)return;const value=Number(match[1]),decimal=(match[1].split('.')[1]||'').length,suffix=match[2];let start;target.setAttribute('aria-label',original);function tick(now){if(start===undefined)start=now;const p=Math.min(1,(now-start)/700),eased=1-Math.pow(1-p,3);target.textContent=(value*eased).toFixed(decimal)+suffix;if(p<1)requestAnimationFrame(tick);else target.textContent=original}requestAnimationFrame(tick)})},{threshold:.25});
+items.forEach(x=>{if(x.classList.contains('fill'))x.classList.add('motion-ready');observer.observe(x)})})();
 </script>
 </body></html>
